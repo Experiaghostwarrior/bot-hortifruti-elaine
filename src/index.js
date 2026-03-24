@@ -96,7 +96,8 @@ app.post('/webhook', async function(req, res) {
             }
 
             // FILTRO C: Fora do horario comercial?
-            if (!isBusinessHours()) {
+            var isDevAdmin = remoteJid.includes('11967239791');
+            if (!isBusinessHours() && !isDevAdmin) {
                 console.log('[Filtro C] Fora do horario comercial. Ignorando: ' + remoteJid);
                 return res.status(200).send('OK');
             }
