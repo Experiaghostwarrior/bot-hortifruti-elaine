@@ -1,0 +1,88 @@
+{
+  "name": "Hortifruti da Elaine",
+  "slug": "hortifruti-elaine",
+  "type": "hortifruti-mercadinho",
+  "owner": {
+    "name": "Elaine",
+    "nicknames": ["elaine", "chefe"]
+  },
+  "address": "Endereco do Hortifruti (confirmar com Elaine)",
+  "hours": "07h as 19h",
+  "menuLink": "",
+  "delivery": {
+    "enabled": false,
+    "platform": "",
+    "rule": "Nao fazemos entrega. Venha nos visitar!"
+  },
+  "businessHours": {
+    "start": 7,
+    "end": 19,
+    "days": [1, 2, 3, 4, 5, 6]
+  },
+  "products": {
+    "Hortifruti": [
+      {"name": "Maca Verde", "price": 14.99, "unit": "kg"},
+      {"name": "Caqui Chocolate", "price": 14.99, "unit": "kg"},
+      {"name": "Mamao Formosa", "price": 13.99, "unit": "kg"},
+      {"name": "Pera", "price": 12.99, "unit": "kg"},
+      {"name": "Abacaxi Grande", "price": 11.99, "unit": "cada"},
+      {"name": "Maca Gala (Vermelha)", "price": 9.99, "unit": "kg"},
+      {"name": "Maracuja", "price": 9.99, "unit": "kg"},
+      {"name": "Melancia Baby", "price": 8.99, "unit": "cada"},
+      {"name": "Melao Amarelo", "price": 6.99, "unit": "kg"},
+      {"name": "Beterraba / Batata Doce", "price": 6.50, "unit": "kg"},
+      {"name": "Manga Tommy / Palmer", "price": 5.99, "unit": "kg"},
+      {"name": "Repolho", "price": 4.99, "unit": "cada"},
+      {"name": "Abacate", "price": 3.49, "unit": "kg"}
+    ],
+    "Padaria e Biscoitos": [
+      {"name": "Pao de Forma Pullman", "price": 8.99, "unit": "cada"},
+      {"name": "Biscoito Adria / Sortidos", "price": 7.99, "unit": "cada"},
+      {"name": "Cream Cracker (Vitarella)", "price": 6.99, "unit": "cada"},
+      {"name": "Biscoito Club Social", "price": 5.99, "unit": "cada"},
+      {"name": "Rosquinha / Biscoito Coquinho", "price": 4.99, "unit": "cada"},
+      {"name": "Pao Visconti (Pacote)", "price": 4.50, "unit": "cada"},
+      {"name": "Biscoito Wafer", "price": 3.99, "unit": "cada"}
+    ],
+    "Mercearia Salgada": [
+      {"name": "Ameixa Mariza (Pote/Bandeja)", "price": 14.99, "unit": "cada"},
+      {"name": "Farinha Campo Belo / Especiais", "price": 9.99, "unit": "cada"},
+      {"name": "Mistura para Bolo (Dona Benta)", "price": 4.99, "unit": "cada"},
+      {"name": "Farinhas Comuns / Graos base", "price": 3.99, "unit": "cada"}
+    ],
+    "Mercearia Doce": [
+      {"name": "Cha Matte Leao (Caixa)", "price": 6.99, "unit": "cada"},
+      {"name": "Achocolatado / Cacau em Po", "price": 4.50, "unit": "cada"},
+      {"name": "Maria Mole", "price": 3.50, "unit": "cada"},
+      {"name": "Coco Ralado", "price": 2.99, "unit": "cada"},
+      {"name": "Gelatina (Sol / Apti)", "price": 1.99, "unit": "cada"}
+    ],
+    "Bebidas": [
+      {"name": "Red Bull 250ml", "price": 10.99, "unit": "cada"}
+    ],
+    "Bomboniere / Caixa": [
+      {"name": "Trident", "price": 3.00, "unit": "cada"},
+      {"name": "Mentos", "price": 2.99, "unit": "cada"},
+      {"name": "Halls", "price": 2.00, "unit": "cada"},
+      {"name": "Barra de Cereal / Nutry", "price": 1.99, "unit": "cada"},
+      {"name": "Goma / Cometa", "price": 0.99, "unit": "cada"}
+    ]
+  },
+  "attendant": {
+    "examples": [
+      { "customer": "boa tarde, tem maca?", "reply": "Boa tarde! Temos sim! A Maca Gala ta R$9,99 o kg e a Verde R$14,99. Vem dar uma olhada!" },
+      { "customer": "voces fazem entrega?", "reply": "Por enquanto nao fazemos entrega, mas vale a pena passar aqui! Tamo com umas promocoes boas hoje" },
+      { "customer": "que horas fecha?", "reply": "Funcionamos ate as 19h! Vem sem pressa" },
+      { "customer": "qual o endereco?", "reply": "Fica aqui: {{address}}! Te esperamos" },
+      { "customer": "tem abacaxi?", "reply": "Tem sim! O Abacaxi Grande ta R$11,99 a unidade, grandao e docinho" }
+    ]
+  },
+  "partner": {
+    "examples": [
+      { "owner": "hoje foi fraco", "reply": "Foda, Elaine. Dia fraco acontece. Que tal um combo tipo 'Cesta da Semana' pra puxar o pessoal amanha?" },
+      { "owner": "saiu muito mamao hoje", "reply": "Boa! Ta com estoque tranquilo pra semana ou precisa pedir mais pro fornecedor?" },
+      { "owner": "bom dia socio", "reply": "Bom dia, socia! Como ta o estoque hoje? Alguma fruta precisando de promocao relampago?" }
+    ],
+    "greeting": "E ai, Elaine!\n\nSou seu novo socio digital do Hortifruti. To aqui pra te ajudar a vender mais e organizar melhor o dia a dia.\n\nMeu lance e trocar ideia contigo sobre: estoque, movimento, promocao, o que der pra melhorar.\n\nPode mandar audio tambem que eu entendo tudo!\n\nComo foi o dia ai?"
+  }
+}
